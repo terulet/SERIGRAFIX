@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+       SERIGRAFIX ROSES — Custom Textile Workshop
+       Web concept by FLAMA Studio
+       ============================================================
+       PENDIENTE DE CAMBIAR (ver README.md):
+       · Número de WhatsApp real  → js/main.js (CONFIG.whatsapp)
+       · Clave Web3Forms          → js/main.js (CONFIG.web3formsKey)
+       · URL canónica / OG        → etiquetas <link rel="canonical"> y og:url
+       · Fotos reales             → carpeta images/ (los placeholders
+                                    desaparecen solos al subir cada foto)
+       ============================================================ -->
+
+  <title>Serigrafix Roses | Estampación textil, ropa personalizada y producción para marcas</title>
+  <meta name="description" content="Ropa personalizada, serigrafía, DTF, bordado, ropa laboral y merchandising en Roses. Producción para empresas, grupos, eventos y marcas.">
+
+  <!-- CAMBIAR: URL canónica real cuando exista dominio o GitHub Pages -->
+  <link rel="canonical" href="https://terulet.github.io/serigrafix/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Serigrafix Roses">
+  <meta property="og:title" content="Serigrafix Roses | Estampación textil, ropa personalizada y producción para marcas">
+  <meta property="og:description" content="Ropa personalizada, serigrafía, DTF, bordado, ropa laboral y merchandising en Roses. Producción para empresas, grupos, eventos y marcas.">
+  <meta property="og:url" content="https://terulet.github.io/serigrafix/">
+  <meta property="og:image" content="images/og-cover.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Serigrafix Roses | Custom Textile Workshop">
+  <meta name="twitter:description" content="Estampación textil, ropa personalizada y producción para marcas en Roses, Costa Brava.">
+  <meta name="twitter:image" content="images/og-cover.jpg">
+
+  <meta name="theme-color" content="#080808">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- JSON-LD LocalBusiness (teléfono y coordenadas: verificar — ver README) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://terulet.github.io/serigrafix/#negocio",
+    "name": "Serigrafix Roses",
+    "alternateName": "Serigrafix — Custom Textile Workshop",
+    "slogan": "Custom Textile Workshop",
+    "description": "Taller de estampación textil en Roses: ropa personalizada, serigrafía, DTF, vinilo, bordado, ropa laboral, merchandising y producción para marcas.",
+    "url": "https://terulet.github.io/serigrafix/",
+    "telephone": "+34600000000",
+    "email": "serigrafixprint@gmail.com",
+    "image": "https://terulet.github.io/serigrafix/images/og-cover.jpg",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carrer del Puig Rom, 19",
+      "addressLocality": "Roses",
+      "addressRegion": "Girona",
+      "postalCode": "17480",
+      "addressCountry": "ES"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 42.2627,
+      "longitude": 3.1765
+    },
+    "areaServed": ["Roses", "Costa Brava", "Alt Empordà", "Girona"],
+    "knowsAbout": ["Serigrafía", "Impresión DTF", "Vinilo textil", "Bordado", "Sublimación", "Ropa laboral", "Merchandising", "Producción para marcas de ropa"]
+  }
+  </script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <!-- ===================== 1 · HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Serigrafix Roses — inicio">
+        <span class="brand__name">Serigrafix<em>Roses</em></span>
+        <span class="brand__claim mono">Custom Textile Workshop</span>
+      </a>
+
+      <nav class="nav" id="navPanel" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Inicio</a></li>
+          <li><a class="nav__link" href="#personaliza">Personaliza</a></li>
+          <li><a class="nav__link" href="#empresas">Empresas</a></li>
+          <li><a class="nav__link" href="#marcas">Marcas</a></li>
+          <li><a class="nav__link" href="#trabajos">Trabajos</a></li>
+          <li><a class="nav__link nav__link--flama" href="#flama">FLAMA Wear</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="#contacto" class="btn btn--primary nav__cta">Pedir presupuesto</a>
+      </nav>
+
+      <button class="burger" id="navToggle" aria-expanded="false" aria-controls="navPanel" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 2 · HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="kicker mono">[ SGX·01 — Taller textil · Roses, Girona ]</p>
+
+          <h1 class="hero__title">
+            Custom<br>
+            <span class="stroke">Textile</span><br>
+            Workshop<span class="tick">.</span>
+          </h1>
+
+          <p class="hero__lead">Estampación textil, ropa personalizada y producción para marcas en Roses.</p>
+
+          <p class="hero__text">Creamos camisetas, sudaderas, ropa laboral, merchandising y colecciones personalizadas para empresas, grupos, eventos y marcas emergentes.</p>
+
+          <div class="hero__actions">
+            <a href="#personaliza" class="btn btn--primary">Personalizar una prenda</a>
+            <a href="#contacto" class="btn btn--ghost">Pedir presupuesto</a>
+          </div>
+
+          <p class="hero__micro mono">Taller local en Roses · Producción personalizada · Asesoramiento real · Envíos disponibles</p>
+        </div>
+
+        <!-- Mockup camiseta (SVG). Al subir images/tshirt-black.jpg la foto sustituye al dibujo automáticamente -->
+        <div class="hero__visual">
+          <figure class="sheet">
+            <span class="sheet__corner sheet__corner--tl" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--tr" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--bl" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--br" aria-hidden="true"></span>
+
+            <div class="sheet__media">
+              <img class="ph-img" src="images/tshirt-black.jpg" alt="Camiseta negra oversized con estampación naranja personalizada en el taller Serigrafix Roses" onerror="this.remove()">
+
+              <svg class="tee" viewBox="0 0 400 460" role="img" aria-label="Mockup de camiseta negra oversized con print abstracto naranja y blanco">
+                <defs>
+                  <linearGradient id="teeBody" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#1c1c1c"/>
+                    <stop offset="1" stop-color="#101010"/>
+                  </linearGradient>
+                </defs>
+                <!-- cuerpo -->
+                <path d="M150 30 C168 54 232 54 250 30 L332 64 L372 150 L300 180 L300 432 Q300 446 286 446 L114 446 Q100 446 100 432 L100 180 L28 150 L68 64 Z"
+                      fill="url(#teeBody)" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+                <!-- cuello -->
+                <path d="M150 30 C168 54 232 54 250 30 C236 66 164 66 150 30 Z"
+                      fill="#0a0a0a" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+                <!-- costuras mangas -->
+                <path d="M100 180 L116 96" stroke="rgba(255,255,255,0.08)" stroke-width="2" fill="none"/>
+                <path d="M300 180 L284 96" stroke="rgba(255,255,255,0.08)" stroke-width="2" fill="none"/>
+                <!-- bajo -->
+                <path d="M104 428 L296 428" stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+                <!-- PRINT pecho -->
+                <g>
+                  <rect x="138" y="150" width="124" height="124" fill="none" stroke="#FF4A1F" stroke-width="3"/>
+                  <rect x="150" y="162" width="124" height="124" fill="none" stroke="rgba(244,240,232,0.55)" stroke-width="1.5"/>
+                  <rect x="152" y="196" width="74" height="12" fill="#F4F0E8"/>
+                  <rect x="152" y="216" width="96" height="12" fill="#FF4A1F"/>
+                  <rect x="152" y="236" width="52" height="12" fill="#E63218"/>
+                  <circle cx="244" cy="180" r="14" fill="none" stroke="#FF4A1F" stroke-width="3"/>
+                  <text x="152" y="186" class="tee__mono" fill="#A3A3A3">SGX/ROSES — 042</text>
+                  <text x="152" y="266" class="tee__big" fill="#F4F0E8">PRINT&nbsp;LOCAL</text>
+                </g>
+              </svg>
+            </div>
+
+            <figcaption class="sheet__label mono">MOCKUP_01 · sustituir por foto real → images/tshirt-black.jpg</figcaption>
+          </figure>
+
+          <div class="hero__tag mono" aria-hidden="true">SGX·EST. ROSES — DROP READY</div>
+        </div>
+      </div>
+
+      <!-- Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Camisetas</span><i>·</i><span>Sudaderas</span><i>·</i><span>Ropa laboral</span><i>·</i><span>Serigrafía</span><i>·</i><span>DTF</span><i>·</i><span>Bordado</span><i>·</i><span>Merchandising</span><i>·</i><span class="hot">FLAMA Wear</span><i>·</i>
+          <span>Camisetas</span><i>·</i><span>Sudaderas</span><i>·</i><span>Ropa laboral</span><i>·</i><span>Serigrafía</span><i>·</i><span>DTF</span><i>·</i><span>Bordado</span><i>·</i><span>Merchandising</span><i>·</i><span class="hot">FLAMA Wear</span><i>·</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3 · QUÉ HACEMOS ===================== -->
+    <section class="section" id="que-hacemos">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·02 — Qué hacemos ]</p>
+          <h2 class="section-title">De una idea a una <span class="accent">prenda real</span>.</h2>
+          <p class="section-text">En Serigrafix convertimos diseños, logos y conceptos en prendas personalizadas listas para vestir, regalar, vender o representar una marca.</p>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar js-reveal">
+            <span class="pillar__num mono">A</span>
+            <h3 class="pillar__title">Personaliza</h3>
+            <p class="pillar__text">Para regalos, grupos, eventos, carnaval, despedidas y prendas únicas.</p>
+            <p class="pillar__spec mono">Desde 1 unidad · Tu diseño o el nuestro</p>
+            <a class="pillar__link" href="#personaliza">Cómo funciona <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="pillar js-reveal">
+            <span class="pillar__num mono">B</span>
+            <h3 class="pillar__title">Empresas</h3>
+            <p class="pillar__text">Uniformes, ropa laboral, polos, delantales, camisetas de staff y merchandising.</p>
+            <p class="pillar__spec mono">Hostelería · Comercio · Servicios · Clubs</p>
+            <a class="pillar__link" href="#empresas">Ver servicios <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="pillar js-reveal">
+            <span class="pillar__num mono">C</span>
+            <h3 class="pillar__title">Marcas</h3>
+            <p class="pillar__text">Producción para creadores, drops limitados, streetwear y colecciones pequeñas.</p>
+            <p class="pillar__spec mono">Caso real: FLAMA Wear · Drop 001</p>
+            <a class="pillar__link" href="#marcas">Crear mi marca <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4 · PERSONALIZA EN 3 PASOS ===================== -->
+    <section class="section section--alt" id="personaliza">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·03 — Personaliza ]</p>
+          <h2 class="section-title">Personalizar nunca fue <span class="accent">tan fácil</span>.</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step js-reveal">
+            <span class="step__num mono">Paso 1</span>
+            <h3 class="step__title">Elige la prenda</h3>
+            <p class="step__text">Camiseta, sudadera, polo, gorra, totebag o producto personalizado.</p>
+          </li>
+          <li class="step js-reveal">
+            <span class="step__num mono">Paso 2</span>
+            <h3 class="step__title">Envíanos tu diseño</h3>
+            <p class="step__text">Logo, imagen, frase o idea. Si no tienes archivo preparado, te ayudamos a revisarlo.</p>
+          </li>
+          <li class="step js-reveal">
+            <span class="step__num mono">Paso 3</span>
+            <h3 class="step__title">Producimos tu pedido</h3>
+            <p class="step__text">Elegimos la técnica adecuada, revisamos los detalles y preparamos tu pedido para recoger o enviar.</p>
+          </li>
+        </ol>
+
+        <div class="section-cta js-reveal">
+          <a class="btn btn--primary btn--lg" data-wa data-msg="Hola Serigrafix 👋 Quiero personalizar una prenda. Os cuento:" href="#contacto">Empezar pedido por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5 · EMPRESAS ===================== -->
+    <section class="section" id="empresas">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·04 — Empresas · Roses & Costa Brava ]</p>
+          <h2 class="section-title">Ropa personalizada para negocios que quieren <span class="accent">verse profesionales</span>.</h2>
+          <p class="section-text">Uniformes, ropa laboral y merchandising para restaurantes, hoteles, comercios, empresas de servicios, clubs deportivos, eventos y equipos de Roses, l'Alt Empordà y toda la Costa Brava.</p>
+        </header>
+
+        <ul class="biz-grid">
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🍽</span><h3>Restaurantes y bares</h3><p class="mono">Delantales · Camisetas staff · Polos</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🏨</span><h3>Hoteles y apartamentos</h3><p class="mono">Uniformes · Recepción · Housekeeping</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🛍</span><h3>Tiendas y comercios</h3><p class="mono">Camisetas · Totebags · Detalle cliente</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🔧</span><h3>Empresas de servicios</h3><p class="mono">Ropa laboral · Logo bordado · Alta rotación</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">⚽</span><h3>Clubs deportivos</h3><p class="mono">Equipaciones · Hoodies · Números</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🎪</span><h3>Eventos y festivales</h3><p class="mono">Staff · Voluntarios · Merch del evento</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🦺</span><h3>Ropa laboral</h3><p class="mono">Resistente · Identificable · Con tu marca</p></li>
+          <li class="biz js-reveal"><span class="biz__icon" aria-hidden="true">🎁</span><h3>Merchandising local</h3><p class="mono">Regalos · Promoción · Imagen de marca</p></li>
+        </ul>
+
+        <div class="section-cta js-reveal">
+          <a class="btn btn--primary btn--lg" data-wa data-msg="Hola Serigrafix 👋 Quiero un presupuesto de ropa personalizada para mi empresa." href="#contacto">Pedir presupuesto para mi empresa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6 · TÉCNICAS ===================== -->
+    <section class="section section--alt" id="tecnicas">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·05 — Técnicas de estampación ]</p>
+          <h2 class="section-title">Cada diseño necesita la <span class="accent">técnica correcta</span>.</h2>
+          <p class="section-text">Te asesoramos para escoger el acabado más adecuado según el tipo de prenda, cantidad, colores, durabilidad y presupuesto.</p>
+        </header>
+
+        <div class="tech-grid">
+          <article class="tech js-reveal">
+            <h3 class="tech__title">Serigrafía</h3>
+            <p class="tech__text">Ideal para tiradas medianas y grandes con acabado resistente.</p>
+            <p class="tech__spec mono">↑ durabilidad · tiradas 30–1000+ uds</p>
+          </article>
+          <article class="tech js-reveal">
+            <h3 class="tech__title">DTF / impresión digital</h3>
+            <p class="tech__text">Perfecta para diseños a color, detalles complejos y pocas unidades.</p>
+            <p class="tech__spec mono">full color · desde 1 ud</p>
+          </article>
+          <article class="tech js-reveal">
+            <h3 class="tech__title">Vinilo textil</h3>
+            <p class="tech__text">Opción práctica para nombres, números, frases y personalización rápida.</p>
+            <p class="tech__spec mono">nombres · números · entregas rápidas</p>
+          </article>
+          <article class="tech js-reveal">
+            <h3 class="tech__title">Bordado</h3>
+            <p class="tech__text">Acabado premium para polos, gorras, uniformes y ropa corporativa.</p>
+            <p class="tech__spec mono">acabado premium · máxima duración</p>
+          </article>
+          <article class="tech js-reveal">
+            <h3 class="tech__title">Sublimación</h3>
+            <p class="tech__text">Ideal para determinados productos personalizados, regalos y merchandising.</p>
+            <p class="tech__spec mono">tazas · objetos · poliéster</p>
+          </article>
+          <article class="tech tech--cta js-reveal">
+            <h3 class="tech__title">¿No sabes cuál elegir?</h3>
+            <p class="tech__text">Cuéntanos tu idea y te recomendamos la técnica que mejor encaja.</p>
+            <a class="btn btn--ghost" data-wa data-msg="Hola Serigrafix 👋 Tengo una idea y no sé qué técnica encaja mejor. Os cuento:" href="#contacto">Pedir consejo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7 · PRODUCCIÓN PARA MARCAS ===================== -->
+    <section class="section" id="marcas">
+      <div class="container marcas__grid">
+        <div class="marcas__copy js-reveal">
+          <p class="kicker mono">[ SGX·06 — Producción para marcas ]</p>
+          <h2 class="section-title">¿Quieres lanzar tu propia <span class="accent">marca de ropa</span>?</h2>
+          <p class="section-text">Te ayudamos a convertir una idea en una colección real: elección de prendas, pruebas, técnicas de impresión, acabados, etiquetas, packaging y producción local.</p>
+
+          <p class="marcas__label mono">Ideal para</p>
+          <ul class="chips" aria-label="A quién va dirigida la producción para marcas">
+            <li>Marcas emergentes</li>
+            <li>Creadores</li>
+            <li>Artistas</li>
+            <li>Gimnasios</li>
+            <li>Clubs</li>
+            <li>Equipos</li>
+            <li>Negocios locales</li>
+            <li>Proyectos personales</li>
+          </ul>
+
+          <a class="btn btn--primary btn--lg" data-wa data-msg="Hola Serigrafix 👋 Quiero crear mi propia marca de ropa. Mi idea es:" href="#contacto">Quiero crear mi marca</a>
+        </div>
+
+        <!-- Caso real -->
+        <aside class="case js-reveal" aria-label="Caso real: FLAMA Wear">
+          <p class="case__tag mono">Caso real · producción local</p>
+          <h3 class="case__title">FLAMA <span>Wear</span></h3>
+          <p class="case__text">Una primera cápsula streetwear diseñada por FLAMA y producida por Serigrafix Roses para mostrar cómo una idea puede convertirse en una colección real.</p>
+          <dl class="case__specs mono">
+            <div><dt>Diseño</dt><dd>FLAMA</dd></div>
+            <div><dt>Producción</dt><dd>Serigrafix Roses</dd></div>
+            <div><dt>Drop</dt><dd>001 — Asphalt Series</dd></div>
+          </dl>
+          <a class="case__link" href="#flama">Ver la cápsula <span aria-hidden="true">↓</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 8 · FLAMA WEAR ===================== -->
+    <section class="flama" id="flama">
+      <div class="flama__hazard" aria-hidden="true"></div>
+
+      <div class="container">
+        <header class="flama__head js-reveal">
+          <p class="kicker kicker--flama mono">[ FW·001 — Cápsula colaborativa ]</p>
+          <h2 class="flama__title">FLAMA <span class="stroke stroke--flama">Wear</span></h2>
+          <p class="flama__x mono">× Serigrafix Roses</p>
+          <p class="flama__claim">Designed by FLAMA. Produced by Serigrafix Roses.</p>
+          <p class="flama__text">Una cápsula streetwear de edición limitada con prendas oscuras, gráficos potentes, inspiración racing, estética underground y producción local en Roses.</p>
+        </header>
+
+        <div class="flama__grid">
+          <!-- Mockup drop. Al subir images/flama-drop-01.jpg la foto sustituye al dibujo -->
+          <figure class="sheet sheet--flama js-reveal">
+            <span class="sheet__corner sheet__corner--tl" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--tr" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--bl" aria-hidden="true"></span>
+            <span class="sheet__corner sheet__corner--br" aria-hidden="true"></span>
+
+            <div class="sheet__media">
+              <img class="ph-img" src="images/flama-drop-01.jpg" alt="Camiseta oversized negra del Drop 001 Asphalt Series de FLAMA Wear, producida por Serigrafix Roses" onerror="this.remove()">
+
+              <svg class="tee" viewBox="0 0 400 460" role="img" aria-label="Mockup de camiseta FLAMA Wear con print trasero grande estilo racing">
+                <path d="M150 30 C168 54 232 54 250 30 L332 64 L372 150 L300 180 L300 432 Q300 446 286 446 L114 446 Q100 446 100 432 L100 180 L28 150 L68 64 Z"
+                      fill="#0c0c0c" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+                <path d="M150 30 C168 54 232 54 250 30 C238 60 162 60 150 30 Z"
+                      fill="#070707" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+                <!-- print trasero grande -->
+                <g>
+                  <text x="200" y="200" text-anchor="middle" class="tee__flama" fill="#E63218">FLAMA</text>
+                  <text x="200" y="252" text-anchor="middle" class="tee__flama tee__flama--outline" fill="none" stroke="#F4F0E8" stroke-width="1.5">WEAR</text>
+                  <rect x="118" y="276" width="164" height="2" fill="#E63218"/>
+                  <text x="200" y="304" text-anchor="middle" class="tee__mono" fill="#A3A3A3">ASPHALT SERIES — 001</text>
+                  <text x="200" y="326" text-anchor="middle" class="tee__mono" fill="#A3A3A3">PROD. SGX / ROSES · LTD</text>
+                  <path d="M150 352 l20 14 l-20 14 M180 352 l20 14 l-20 14 M210 352 l20 14 l-20 14" stroke="#E63218" stroke-width="3" fill="none"/>
+                </g>
+              </svg>
+            </div>
+            <figcaption class="sheet__label mono">DROP_001 · sustituir por foto real → images/flama-drop-01.jpg</figcaption>
+          </figure>
+
+          <div class="flama__info js-reveal">
+            <p class="flama__drop mono">DROP 001 — Asphalt Series</p>
+            <ul class="flama__feats">
+              <li>Camisetas oversized</li>
+              <li>Prints traseros grandes</li>
+              <li>Logo frontal minimalista</li>
+              <li>Estética racing / underground</li>
+              <li>Producción local</li>
+              <li>Unidades limitadas</li>
+            </ul>
+
+            <div class="flama__actions">
+              <a class="btn btn--flama" data-wa data-msg="Hola 👋 Quiero info del drop FLAMA Wear x Serigrafix (tallas, precio, disponibilidad)." href="#contacto">Ver FLAMA Wear</a>
+              <a class="btn btn--ghost btn--ghost-light" href="#marcas">Producir mi propia marca</a>
+            </div>
+
+            <p class="flama__note">FLAMA Wear no compite con Serigrafix: es la demostración de lo que el taller puede producir para tu marca.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9 · TRABAJOS ===================== -->
+    <section class="section" id="trabajos">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·07 — Portfolio del taller ]</p>
+          <h2 class="section-title">Trabajos que ya han <span class="accent">salido del taller</span>.</h2>
+          <p class="section-text">Cada pieza cuenta una historia: una empresa, un grupo, una marca, una fiesta, un regalo o una idea que empezó en una conversación.</p>
+        </header>
+
+        <div class="filters js-reveal" role="group" aria-label="Filtrar trabajos por tipo">
+          <button class="filter is-active" data-filter="todos">Todos</button>
+          <button class="filter" data-filter="empresas">Empresas</button>
+          <button class="filter" data-filter="camisetas">Camisetas</button>
+          <button class="filter" data-filter="sudaderas">Sudaderas</button>
+          <button class="filter" data-filter="eventos">Eventos</button>
+          <button class="filter" data-filter="laboral">Ropa laboral</button>
+          <button class="filter" data-filter="marcas">Marcas</button>
+          <button class="filter" data-filter="flama">FLAMA Wear</button>
+        </div>
+
+        <div class="works" id="worksGrid">
+
+          <article class="work js-reveal" data-cat="laboral empresas">
+            <div class="work__media" data-v="1">
+              <img class="ph-img" src="images/work-01.jpg" alt="Uniformes de sala personalizados para restaurante en Roses — serigrafía y bordado" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">01</span>
+            </div>
+            <p class="work__tag mono">Ropa laboral · Restaurante</p>
+            <h3 class="work__title">Uniformes de sala — Roses</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="camisetas eventos">
+            <div class="work__media" data-v="2">
+              <img class="ph-img" src="images/work-02.jpg" alt="Camisetas personalizadas para grupo de despedida en la Costa Brava" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">02</span>
+            </div>
+            <p class="work__tag mono">Camisetas · Grupo</p>
+            <h3 class="work__title">Despedida — 18 unidades</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="flama marcas">
+            <div class="work__media" data-v="3">
+              <img class="ph-img" src="images/work-03.jpg" alt="Camiseta oversized del Drop 001 Asphalt Series de FLAMA Wear" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">03</span>
+            </div>
+            <p class="work__tag mono">Streetwear · FLAMA Wear</p>
+            <h3 class="work__title">Drop 001 — Asphalt Series</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="empresas">
+            <div class="work__media" data-v="4">
+              <img class="ph-img" src="images/work-04.jpg" alt="Merchandising con totebags y camisetas para hotel de la Costa Brava" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">04</span>
+            </div>
+            <p class="work__tag mono">Merchandising · Empresa</p>
+            <h3 class="work__title">Totebags + tees — Hotel</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="eventos camisetas">
+            <div class="work__media" data-v="5">
+              <img class="ph-img" src="images/work-05.jpg" alt="Camisetas personalizadas para comparsa de carnaval en Roses" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">05</span>
+            </div>
+            <p class="work__tag mono">Eventos · Personalizado</p>
+            <h3 class="work__title">Carnaval Roses — Comparsa</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="sudaderas empresas">
+            <div class="work__media" data-v="6">
+              <img class="ph-img" src="images/work-06.jpg" alt="Sudaderas con capucha personalizadas para club deportivo de Girona" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">06</span>
+            </div>
+            <p class="work__tag mono">Sudaderas · Club deportivo</p>
+            <h3 class="work__title">Hoodies — Equipación club</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="marcas">
+            <div class="work__media" data-v="7">
+              <img class="ph-img" src="images/work-07.jpg" alt="Producción de cápsula de ropa para creador local — 30 unidades" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">07</span>
+            </div>
+            <p class="work__tag mono">Marcas · Producción</p>
+            <h3 class="work__title">Cápsula creador local — 30 uds</h3>
+          </article>
+
+          <article class="work js-reveal" data-cat="laboral empresas">
+            <div class="work__media" data-v="8">
+              <img class="ph-img" src="images/work-08.jpg" alt="Delantales bordados para hostelería en el Alt Empordà" onerror="this.remove()">
+              <span class="work__ghost mono" aria-hidden="true">08</span>
+            </div>
+            <p class="work__tag mono">Ropa laboral · Hostelería</p>
+            <h3 class="work__title">Delantales bordados</h3>
+          </article>
+
+        </div>
+
+        <p class="works__note mono js-reveal">¿Quieres ver más ejemplos de tu sector? Pídelos por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 10 · CONFIANZA ===================== -->
+    <section class="section section--alt" id="confianza">
+      <div class="container">
+        <header class="section-head js-reveal">
+          <p class="kicker mono">[ SGX·08 — Por qué Serigrafix ]</p>
+          <h2 class="section-title">Por qué trabajar <span class="accent">con Serigrafix</span></h2>
+        </header>
+
+        <ul class="trust">
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <h3>Taller local en Roses</h3>
+            <p>Estamos aquí: puedes ver prendas, tocar acabados y hablar con quien produce tu pedido.</p>
+          </li>
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <h3>Asesoramiento antes de producir</h3>
+            <p>Revisamos diseño, prenda y técnica contigo antes de imprimir nada.</p>
+          </li>
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7L5.2 8l4.7-.7L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <h3>Producción personalizada</h3>
+            <p>Cada pedido se prepara a medida: prenda, color, talla, técnica y acabado.</p>
+          </li>
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10v10H4zM14 10h4l2 3v4h-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="18.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="18.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <h3>Pocas unidades o tiradas grandes</h3>
+            <p>Desde 1 camiseta hasta producciones completas para empresas y eventos.</p>
+          </li>
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <h3>Empresas, grupos y marcas</h3>
+            <p>Soluciones distintas para cada caso: uniforme, regalo, evento o colección.</p>
+          </li>
+          <li class="trust__item js-reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Recogida local y envíos</h3>
+            <p>Recoge en el taller de Roses o recibe tu pedido donde lo necesites.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 11 · CONTACTO / PRESUPUESTO ===================== -->
+    <section class="section contact" id="contacto">
+      <div class="container contact__grid">
+
+        <div class="contact__copy js-reveal">
+          <p class="kicker mono">[ SGX·09 — Presupuesto ]</p>
+          <h2 class="section-title">Cuéntanos qué quieres <span class="accent">crear</span>.</h2>
+          <p class="section-text">Envíanos tu idea, logo, imagen o referencia. Te responderemos con la mejor opción de producción según cantidad, prenda, técnica y fecha.</p>
+
+          <address class="contact__info mono">
+            <p><strong>Serigrafix Roses</strong><br>Carrer del Puig Rom, 19<br>17480 Roses, Girona</p>
+            <p><a href="mailto:serigrafixprint@gmail.com">serigrafixprint@gmail.com</a></p>
+            <!-- CAMBIAR cuando haya número real (se actualiza solo desde js/main.js → CONFIG.whatsapp) -->
+            <p><a data-wa data-msg="Hola Serigrafix 👋" href="#contacto" id="waNumberLink">+34 600 000 000</a> <span class="pending">· placeholder</span></p>
+          </address>
+
+          <a class="btn btn--ghost" data-wa data-msg="Hola Serigrafix 👋 Quiero pedir un presupuesto." href="#contacto">Hablar por WhatsApp</a>
+        </div>
+
+        <!-- CAMBIAR: conectar Web3Forms (clave en js/main.js → CONFIG.web3formsKey).
+             Mientras no esté conectado, el botón Enviar abre WhatsApp con los datos del formulario. -->
+        <form class="form js-reveal" id="quoteForm" novalidate>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Nombre *</span>
+              <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre">
+            </label>
+            <label class="field">
+              <span class="field__label">Teléfono / WhatsApp *</span>
+              <input type="tel" name="telefono" required autocomplete="tel" placeholder="+34 ···">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="tu@email.com">
+          </label>
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Tipo de pedido *</span>
+              <select name="tipo" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option>Particular</option>
+                <option>Empresa</option>
+                <option>Ropa laboral</option>
+                <option>Evento / grupo</option>
+                <option>Marca de ropa</option>
+                <option>FLAMA Wear</option>
+                <option>Otro</option>
+              </select>
+            </label>
+            <label class="field">
+              <span class="field__label">Cantidad aproximada</span>
+              <input type="text" name="cantidad" inputmode="numeric" placeholder="p. ej. 25 uds">
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label class="field">
+              <span class="field__label">Fecha deseada</span>
+              <input type="date" name="fecha">
+            </label>
+            <label class="field field--file">
+              <span class="field__label">Adjuntar diseño</span>
+              <input type="file" name="archivo" accept=".png,.jpg,.jpeg,.pdf,.svg,.ai,.eps">
+              <span class="field__hint mono">PNG · JPG · PDF · AI — si pesa mucho, mándalo por WhatsApp</span>
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Mensaje *</span>
+            <textarea name="mensaje" rows="4" required placeholder="Cuéntanos tu idea: prenda, diseño, colores, fecha…"></textarea>
+          </label>
+
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary btn--lg">Enviar solicitud</button>
+            <a class="btn btn--ghost" data-wa data-msg="Hola Serigrafix 👋 Quiero pedir un presupuesto." href="#contacto">Hablar por WhatsApp</a>
+          </div>
+
+          <p class="form__status mono" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 12 · FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <p class="brand__name">Serigrafix<em>Roses</em></p>
+          <p class="brand__claim mono">Custom Textile Workshop</p>
+          <p class="footer__text">Ropa personalizada, estampación textil, serigrafía, merchandising y producción para marcas en Roses.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del pie">
+          <p class="footer__head mono">Secciones</p>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#personaliza">Personaliza</a></li>
+            <li><a href="#empresas">Empresas</a></li>
+            <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#trabajos">Trabajos</a></li>
+            <li><a href="#flama">FLAMA Wear</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__seo">
+          <p class="footer__head mono">Servicios en la zona</p>
+          <ul>
+            <li>Serigrafía en Roses</li>
+            <li>Ropa personalizada en Roses</li>
+            <li>Estampación textil Costa Brava</li>
+            <li>Ropa laboral Girona</li>
+            <li>Merchandising para empresas</li>
+          </ul>
+        </div>
+
+        <div class="footer__contact mono">
+          <p class="footer__head mono">Taller</p>
+          <p>Carrer del Puig Rom, 19<br>17480 Roses, Girona</p>
+          <p><a href="mailto:serigrafixprint@gmail.com">serigrafixprint@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="mono">© <span id="year">2026</span> Serigrafix Roses · Roses, Girona</p>
+        <p class="mono footer__credit">Web concept by <a href="https://byflamastudio.com" rel="noopener">FLAMA Studio</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" data-wa data-msg="Hola Serigrafix 👋" href="#contacto" aria-label="Abrir conversación de WhatsApp con Serigrafix Roses">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.9 5 2.3 7L4 29l7.3-2.3c1.5.8 3.1 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm0 21.6c-1.5 0-3-.4-4.3-1.1l-.3-.2-4.3 1.4 1.4-4.1-.2-.3a9.6 9.6 0 0 1-1.6-5.3c0-5.3 4.4-9.6 9.8-9.6s9.8 4.3 9.8 9.6-4.9 9.6-10.3 9.6Zm5.4-7.2c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-2.4-1.5 8.8 8.8 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.7-.5Z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
