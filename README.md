@@ -27,7 +27,7 @@ serigrafix-roses/
 1. Crear repo nuevo (p. ej. `serigrafix`) en la cuenta **terulet**.
 2. Subir los archivos manteniendo las carpetas `css/`, `js/`, `images/`.
 3. *Settings → Pages → Branch:* `main` / `(root)` → **Save**.
-4. La web queda en `https://terulet.github.io/serigrafix/`.
+4. La web queda en `https://terulet.github.io/SERIGRAFIX/`.
 
 **Desde iPhone:** en github.com → repo → `Add file → Upload files`. Para que
 `css/styles.css` quede dentro de su carpeta, escribir `css/styles.css` en el
@@ -44,7 +44,7 @@ nombre del archivo al subirlo (GitHub crea la carpeta sola). Igual con
 |---|---|---|
 | **Nº WhatsApp real** | `js/main.js` → `CONFIG.whatsapp` (formato `34XXXXXXXXX`) | 🔴 placeholder `34600000000` |
 | **Clave Web3Forms** | `js/main.js` → `CONFIG.web3formsKey` | 🔴 placeholder |
-| **URL canónica + og:url** | `index.html` (head) | 🔴 apunta a `terulet.github.io/serigrafix/` — cambiar si hay dominio propio |
+| **URL canónica + og:url** | `index.html` (head) | GitHub Pages en `terulet.github.io/SERIGRAFIX/` |
 | **Imagen OG** | subir `images/og-cover.jpg` (1200×630) | 🔴 pendiente |
 | **Teléfono JSON-LD** | `index.html` → bloque `application/ld+json` | 🔴 placeholder |
 | **Coordenadas JSON-LD** | mismo bloque (`geo`) — ahora centro de Roses, ajustar a Carrer del Puig Rom 19 | 🟡 aproximadas |
